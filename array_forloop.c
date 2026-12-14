@@ -1,10 +1,10 @@
 #include<stdio.h>
-void main()
+int main()
 {
-    int a[]={10,20,30,40};
+    int a[5]={10,20,30,40,50};
     int i;
-    for(i=0;i<4;i++){
-        printf("a[%d]=%d\n",i,a[i]);
+    for(int i=0;i<5;i++){
+        printf("%d\n",a[i]);
     }
-
+    return 0;
 }
