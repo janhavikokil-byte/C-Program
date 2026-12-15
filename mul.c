@@ -1,11 +1,11 @@
 #include<stdio.h>
 int main()
 {
-    int a,b,mul;
+    int a,b, multiplication;
     printf("enter value of a,b");
     scanf("%d %d",&a,&b);
-    mul = a*b;
-    printf("multiplication of a,b is %d",mul);
+    multiplication = a*b;
+    printf("multiplication of a,b is %d", multiplication);
     return 0;
 
 }
