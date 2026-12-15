@@ -1,9 +1,9 @@
 #include<stdio.h>
 int main() {
-int a,b,sum;
+int a,b,add;
 printf("Enter two numbers:");
 scanf("%d%d",&a,&b);
-sum=a+b;
-printf("Sum: %d", sum);
+add=a+b;
+printf("add: %d", sum);
 return 0;
 }
