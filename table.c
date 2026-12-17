@@ -8,7 +8,7 @@ int main()
     scanf("%d",&s3);
     scanf("%d",&s4);
     scanf("%d",&s5);
-    printf("your marks are recorded\n");
+    printf("your marks are recorded\n.");
     printf("sr no\t subject\t marks\n");
     printf("1\t maths \t%d\n",s1);
     printf("2\t pic \t%d\n",s2);
