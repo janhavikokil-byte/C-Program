@@ -2,7 +2,7 @@
 void area()
 {
     float radius,area;
-    printf("enter value of radius");
+    printf("enter value of radius.");
     scanf("%f",&radius);
     area = 3.14*radius*radius;
     printf("the area of circle is %f",area);    
