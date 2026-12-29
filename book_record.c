@@ -9,7 +9,7 @@ int main() {
     struct Book b1;
     printf("Enter Book ID:\n".);
     scanf("%d",&b1.bookId);
-    printf("Enter Title:\n");
+    printf("Enter Title:\n".);
     scanf("%s",b1.title);
     printf("Enter Author:\n");
     scanf("%s",b1.author);
