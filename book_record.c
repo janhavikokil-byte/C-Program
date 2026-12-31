@@ -11,7 +11,7 @@ int main() {
     scanf("%d",&b1.bookId);
     printf("Enter Title:\n".);
     scanf("%s",b1.title);
-    printf("Enter Author:\n");
+    printf("Enter Author:\n".);
     scanf("%s",b1.author);
     printf("Enter Price:\n");
     scanf("%f",&b1.price);
