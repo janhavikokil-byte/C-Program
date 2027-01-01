@@ -7,13 +7,13 @@ struct Book{
 };
 int main() {
     struct Book b1;
-    printf("Enter Book ID:\n");
+    printf("Enter Book ID:\n".);
     scanf("%d",&b1.bookId);
-    printf("Enter Title:\n");
+    printf("Enter Title:\n".);
     scanf("%s",b1.title);
-    printf("Enter Author:\n");
+    printf("Enter Author:\n".);
     scanf("%s",b1.author);
-    printf("Enter Price:\n");
+    printf("Enter Price:\n".);
     scanf("%f",&b1.price);
     printf("\n---Book Details ---\n");
     printf("Book ID:%d\nTitle:%s\nAuthor:%s\nPrice:%.2f\n",
