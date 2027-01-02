@@ -8,7 +8,7 @@ int sum(int a,int b)
 int main()
 {
     int a,b,result;
-    printf("enter values of a,b");
+    printf("enter values of a,b.");
     scanf("%d %d",&a,&b);
     result = sum(a,b);
     printf("sum of a,b is %d\n",result);
